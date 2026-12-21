@@ -1,6 +1,7 @@
 { pkgs, ... }:
 let
   my_ros_distro = "jazzy";
+  my_ros_domain_id = 42;
 
   root_dir = toString ./.;
   translated_dir = "/home/ws/$(pwd | sed 's|^${root_dir}||')";
@@ -18,6 +19,7 @@ in
 
   enterShell = ''
     export MY_ROS_DISTRO=${my_ros_distro}
+    export MY_ROS_DOMAIN_ID=${my_ros_domain_id}
     export MY_USER_UID=$(id -u)
     export MY_USER_GID=$(id -g)
 

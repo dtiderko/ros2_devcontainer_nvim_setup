@@ -7,7 +7,8 @@ Why specifically ROS2 Jazzy? Because this is the latest version of ROS2 which
 [stage_ros2](https://github.com/tuw-robotics/stage_ros2) supports.
 
 If using a different version of ROS2 is desired you can just change the
-`my_ros_distro` variable at the top of the [devenv.nix](./devenv.nix) file.
+`my_ros_distro` variable at the top of the [devenv.nix](./devenv.nix) file. Up
+there you can also change the `DOMAIN_ID` used by ros.
 
 This setup is inspired by the setup [ROS2's official guide](https://docs.ros.org/en/jazzy/How-To-Guides/Setup-ROS-2-with-VSCode-and-Docker-Container.html)
 recommends. My setup may work with vscode but I have not tested it.
