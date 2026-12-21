@@ -1,7 +1,7 @@
 { pkgs, ... }:
 let
   my_ros_distro = "jazzy";
-  my_ros_domain_id = 42;
+  my_ros_domain_id = "42";
 
   root_dir = toString ./.;
   translated_dir = "/home/ws/$(pwd | sed 's|^${root_dir}||')";
