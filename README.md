@@ -12,7 +12,7 @@ If using a different version of ROS2 is desired you can just change the
 This setup is inspired by the setup [ROS2's official guide](https://docs.ros.org/en/jazzy/How-To-Guides/Setup-ROS-2-with-VSCode-and-Docker-Container.html)
 recommends. My setup may work with vscode but I have not tested it.
 
-# Everything this setup enabled me to do
+## Everything this setup enabled me to do
 
 > None of this is installed on my host system. Everything is inside a docker
 > container
