@@ -4,9 +4,10 @@
     "build": {
         "dockerfile": "Dockerfile",
         "args": {
-            "USERNAME": "${localEnv:USER}",
-            "USER_UID": "${localEnv:HOST_UID}",
-            "USER_GID": "${localEnv:HOST_GID}"
+            "MY_ROS_DISTRO": "${localEnv:MY_ROS_DISTRO}",
+            "MY_USERNAME": "${localEnv:USER}",
+            "MY_USER_UID": "${localEnv:MY_USER_UID}",
+            "MY_USER_GID": "${localEnv:MY_USER_GID}"
         }
     },
     "workspaceFolder": "/home/ws",

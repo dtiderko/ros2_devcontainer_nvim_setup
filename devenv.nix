@@ -1,5 +1,7 @@
 { pkgs, ... }:
 let
+  my_ros_distro = "jazzy";
+
   root_dir = toString ./.;
   translated_dir = "/home/ws/$(pwd | sed 's|^${root_dir}||')";
   devcontainer_exec = cmd: ''
@@ -15,8 +17,9 @@ in
     ];
 
   enterShell = ''
-    export HOST_UID=$(id -u)
-    export HOST_GID=$(id -g)
+    export MY_ROS_DISTRO=${my_ros_distro}
+    export MY_USER_UID=$(id -u)
+    export MY_USER_GID=$(id -g)
 
     mkdir -p ${root_dir}/src
     if [ ! -d ${root_dir}/src/stage ]; then
