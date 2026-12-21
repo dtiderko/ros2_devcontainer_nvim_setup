@@ -1,0 +1,9 @@
+# I believe I have added this file and its options because clangd would break
+# without it. At least when developing on an Ubuntu 24.04 Laptop with ROS2 Jazzy
+# installed.
+
+CompileFlags:
+  Add:
+    - "-std=c++17"
+    - "-isystem/usr/include/c++/13"
+    - "-isystem/usr/include/x86_64-linux-gnu/c++/13"
