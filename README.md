@@ -110,3 +110,12 @@ bash scripts/install_deps.bash
 This file contains a cpp style guide which tries to mimic rust-fmt's style.
 
 It mostly matches the one I have found here: <https://gist.github.com/YodaEmbedding/c2c77dc693d11f3734d78489f9a6eea4>
+
+## Rebuilding the devcontainer
+
+If you change anything inside the .devcontainer directory you will need to rebuild
+the devcontainer:
+
+```bash
+devcontainer up --remove-existing-container
+```
