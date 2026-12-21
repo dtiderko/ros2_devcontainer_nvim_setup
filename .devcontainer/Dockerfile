@@ -1,5 +1,6 @@
 ARG MY_ROS_DISTRO
 FROM osrf/ros:${MY_ROS_DISTRO}-desktop-full
+ARG MY_ROS_DISTRO
 
 ARG MY_USERNAME
 ARG MY_USER_UID
@@ -7,7 +8,8 @@ ARG MY_USER_GID
 
 RUN test -n "$MY_USERNAME" || (echo "ERROR: MY_USERNAME is required" && exit 1) && \
     test -n "$MY_USER_UID" || (echo "ERROR: MY_USER_UID is required" && exit 1) && \
-    test -n "$MY_USER_GID" || (echo "ERROR: MY_USER_GID is required" && exit 1)
+    test -n "$MY_USER_GID" || (echo "ERROR: MY_USER_GID is required" && exit 1) && \
+    test -n "$MY_ROS_DISTRO" || (echo "ERROR: MY_ROS_DISTRO is required" && exit 1)
 
 # install remaining deps
 # clangd -> for nvim lsp
